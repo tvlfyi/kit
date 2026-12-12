@@ -9,9 +9,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
-      "url": "https://github.com/ryantm/agenix/archive/5e5b88a0c8e56f291a108c2fe9934054d9745b2e.tar.gz",
-      "hash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U="
+      "revision": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
+      "url": "https://github.com/ryantm/agenix/archive/60b6a60f2503f93d131b74c2f7f8600dc6ffbb28.tar.gz",
+      "hash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk="
     },
     "bqn-libs": {
       "type": "Git",
@@ -53,9 +53,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "c216bf5a1f173b0481bd5c8c489ebe5595ecc68c",
-      "url": "https://github.com/nix-community/home-manager/archive/c216bf5a1f173b0481bd5c8c489ebe5595ecc68c.tar.gz",
-      "hash": "sha256-/0tELNnhdSnP+bHSdWiEe6KpfSwi6WrTnT9cm/jNkjA="
+      "revision": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
+      "url": "https://github.com/nix-community/home-manager/archive/0b24159c6be524bdfa9f757e679c3d3f35cae85e.tar.gz",
+      "hash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg="
     },
     "impermanence": {
       "type": "Git",
@@ -79,9 +79,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "5c7912af5141e323ff0bd25c95bd6d3b889b8c53",
-      "url": "https://github.com/nmattia/naersk/archive/5c7912af5141e323ff0bd25c95bd6d3b889b8c53.tar.gz",
-      "hash": "sha256-75jRkpI2iya4fd/FPOyE9+BuiAp/2sV/hYtwrj6IyME="
+      "revision": "16019d3366f609c2fe854f37c7adc62b35090ff2",
+      "url": "https://github.com/nmattia/naersk/archive/16019d3366f609c2fe854f37c7adc62b35090ff2.tar.gz",
+      "hash": "sha256-h24Pj3Beqf5DhxwLZ0Bvs60rPfcfH8gY2py2++m/uUs="
     },
     "napalm": {
       "type": "Git",
@@ -100,8 +100,8 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1100280.3ec636362e18/nixexprs.tar.xz",
-      "hash": "sha256-17eNBI5Khe4JZaRkL5hRGPWf8MZ6qv+bWAr4V8YeKBw="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.xz",
+      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
     },
     "nixpkgs-stable": {
       "type": "Channel",
@@ -119,9 +119,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0d0575988e4bb9ebc4cf1afb1cec1ceac0b5914e",
-      "url": "https://github.com/oxalica/rust-overlay/archive/0d0575988e4bb9ebc4cf1afb1cec1ceac0b5914e.tar.gz",
-      "hash": "sha256-6sLQgHX/V/yF8VrhmsJroujeRua1GY3nDTEpnY7tHF4="
+      "revision": "50e7fb59e4cb12a3371e42eebfb392fe9ffc963d",
+      "url": "https://github.com/oxalica/rust-overlay/archive/50e7fb59e4cb12a3371e42eebfb392fe9ffc963d.tar.gz",
+      "hash": "sha256-KXEAssYuJ2WRdhxEYNBnWWFpcAk7MFJwJxNb5y35FHc="
     },
     "rustsec-advisory-db": {
       "type": "Git",
@@ -132,9 +132,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ea60a296f48f91775a152ff3a0fea89e11001b2e",
-      "url": "https://github.com/RustSec/advisory-db/archive/ea60a296f48f91775a152ff3a0fea89e11001b2e.tar.gz",
-      "hash": "sha256-/uTXdsyISjhoHtqpV5AnFL4S5ZQQ0xCtBEg0fWeekgM="
+      "revision": "9af89d8dc6de67777f9d58b78106c8add835ea2b",
+      "url": "https://github.com/RustSec/advisory-db/archive/9af89d8dc6de67777f9d58b78106c8add835ea2b.tar.gz",
+      "hash": "sha256-1nBPHXMchNYrQX0EwFAdd0ZdLuZ91HTxK9i4hWu8DMU="
     },
     "slam": {
       "type": "Git",
@@ -146,9 +146,9 @@
       },
       "branch": "trunk",
       "submodules": false,
-      "revision": "cdd2d15eb58155b22562e5557ac787ab17d31515",
-      "url": "https://git.informatics.coop/nix/slam/archive/cdd2d15eb58155b22562e5557ac787ab17d31515.tar.gz",
-      "hash": "sha256-YURpKR0XALsHc6Fp2OwOAu8Ex1CJCMIbNi2QSDABwG4="
+      "revision": "c19074b55c0edda8cd219aee374761e7e258ddca",
+      "url": "https://git.informatics.coop/nix/slam/archive/c19074b55c0edda8cd219aee374761e7e258ddca.tar.gz",
+      "hash": "sha256-HfZxD+jnSYJFnfHCY1YhzF5q9aVf/27zRSk1S3ku/yo="
     }
   },
   "version": 8

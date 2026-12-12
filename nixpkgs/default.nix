@@ -58,6 +58,10 @@ let
   # Use `stableNixpkgs` from above.
   stableOverlay = _unstableSelf: unstableSuper: {
     tpm2-pkcs11 = stableNixpkgs.tpm2-pkcs11;
+
+    # PCRE 1 was removed from unstable, but some Haskell packages (e.g.
+    # pcre-light, used by krank) still depend on it.
+    pcre = stableNixpkgs.pcre;
   };
 in
 import nixpkgsSrc (commonNixpkgsArgs // {

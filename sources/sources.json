@@ -22,9 +22,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "eb160bf4959c0ae77435e1f51fe72176bc9f4f4f",
-      "url": "https://github.com/mlochbaum/bqn-libs/archive/eb160bf4959c0ae77435e1f51fe72176bc9f4f4f.tar.gz",
-      "hash": "sha256-DxaVzePYDUdwAMj4TlPLa+7sT6B+lQnw2naYCD01Eww="
+      "revision": "f44ca75cf2127ff3dfc0ccfc318c6d3f23c13d8c",
+      "url": "https://github.com/mlochbaum/bqn-libs/archive/f44ca75cf2127ff3dfc0ccfc318c6d3f23c13d8c.tar.gz",
+      "hash": "sha256-NWh2RUf8EQm3clCLvSqjSzOl6xazpaE6sNChaLaUmyk="
     },
     "emacs-gpu": {
       "type": "GitRelease",
@@ -53,9 +53,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
-      "url": "https://github.com/nix-community/home-manager/archive/0b24159c6be524bdfa9f757e679c3d3f35cae85e.tar.gz",
-      "hash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg="
+      "revision": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+      "url": "https://github.com/nix-community/home-manager/archive/2bceff1495c3d01fd16f646361c7916b4c1a577c.tar.gz",
+      "hash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys="
     },
     "impermanence": {
       "type": "Git",
@@ -66,9 +66,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2",
-      "url": "https://github.com/nix-community/impermanence/archive/fa627f4c8b8e92f58f58a73d99ee4e1304e64eb2.tar.gz",
-      "hash": "sha256-s0TeXWG5Ci75Y/Hzon0Z7NrN/fG773Rc54/z6oPFszQ="
+      "revision": "2d2055b71d42671d37737ca52deb45851d4ed51b",
+      "url": "https://github.com/nix-community/impermanence/archive/2d2055b71d42671d37737ca52deb45851d4ed51b.tar.gz",
+      "hash": "sha256-lKaNbpmwVoKm6Red1AC3L2KWmRzlu0KhtDoz3nF4Xxk="
     },
     "naersk": {
       "type": "Git",
@@ -100,8 +100,8 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.xz",
-      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz",
+      "hash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds="
     },
     "nixpkgs-stable": {
       "type": "Channel",
@@ -119,9 +119,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "50e7fb59e4cb12a3371e42eebfb392fe9ffc963d",
-      "url": "https://github.com/oxalica/rust-overlay/archive/50e7fb59e4cb12a3371e42eebfb392fe9ffc963d.tar.gz",
-      "hash": "sha256-KXEAssYuJ2WRdhxEYNBnWWFpcAk7MFJwJxNb5y35FHc="
+      "revision": "89ad41d86bb5421d52198948dcbaf30279c071cc",
+      "url": "https://github.com/oxalica/rust-overlay/archive/89ad41d86bb5421d52198948dcbaf30279c071cc.tar.gz",
+      "hash": "sha256-pXkQXqGyuZ4H110nYi+pavdaaCNVsfbCxShLK3Ay378="
     },
     "rustsec-advisory-db": {
       "type": "Git",
@@ -132,9 +132,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9af89d8dc6de67777f9d58b78106c8add835ea2b",
-      "url": "https://github.com/RustSec/advisory-db/archive/9af89d8dc6de67777f9d58b78106c8add835ea2b.tar.gz",
-      "hash": "sha256-1nBPHXMchNYrQX0EwFAdd0ZdLuZ91HTxK9i4hWu8DMU="
+      "revision": "7024d8e17481e6b22551ae27acc0d65522bad85d",
+      "url": "https://github.com/RustSec/advisory-db/archive/7024d8e17481e6b22551ae27acc0d65522bad85d.tar.gz",
+      "hash": "sha256-Qts5G0CcgEFXTFHjBk2dsDh3PkZEO55XI/IZHNioVQI="
     },
     "slam": {
       "type": "Git",
